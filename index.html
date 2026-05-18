@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Cursor Power Demo</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Built with Cursor</p>
+          <h1>From an empty repo to a visual demo.</h1>
+          <p class="lede">
+            This tiny page shows how Cursor can inspect a repository, add a
+            runnable experience, verify it, commit it, push it, and prepare a PR.
+          </p>
+          <div class="actions">
+            <a class="button primary" href="#demo">Try the demo</a>
+            <a class="button secondary" href="https://cursor.com" target="_blank" rel="noreferrer">Learn Cursor</a>
+          </div>
+        </div>
+
+        <div class="orb-card" aria-label="Animated visual demo">
+          <div class="orb">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+          <div class="status-card">
+            <span class="status-dot"></span>
+            <p>Agent is building</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="demo" class="demo-panel">
+        <div>
+          <p class="eyebrow">Interactive moment</p>
+          <h2>Click the cards to see the workflow light up.</h2>
+        </div>
+        <div class="workflow" aria-live="polite">
+          <button class="step active" data-color="linear-gradient(135deg, #7c3aed, #06b6d4)">
+            <span>01</span>
+            Inspect the repo
+          </button>
+          <button class="step" data-color="linear-gradient(135deg, #06b6d4, #22c55e)">
+            <span>02</span>
+            Build the visual
+          </button>
+          <button class="step" data-color="linear-gradient(135deg, #f97316, #ec4899)">
+            <span>03</span>
+            Verify it works
+          </button>
+          <button class="step" data-color="linear-gradient(135deg, #111827, #7c3aed)">
+            <span>04</span>
+            Push to GitHub
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
