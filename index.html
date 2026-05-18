@@ -3,61 +3,164 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Cursor Power Demo</title>
+    <meta
+      name="description"
+      content="Ross Web Services builds sharp, fast websites and digital advertising systems for local businesses."
+    >
+    <title>Ross Web Services | Hartford Websites & Digital Ads</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap"
+      rel="stylesheet"
+    >
     <link rel="stylesheet" href="styles.css">
   </head>
   <body>
-    <main class="app-shell">
+    <header class="site-header">
+      <a class="brand" href="#" aria-label="Ross Web Services home">
+        <span>RWS</span>
+        Ross Web Services
+      </a>
+      <nav aria-label="Primary navigation">
+        <a href="#services">Services</a>
+        <a href="#work">Work</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
       <section class="hero">
         <div class="hero-copy">
-          <p class="eyebrow">Built with Cursor</p>
-          <h1>From an empty repo to a visual demo.</h1>
+          <p class="eyebrow">Hartford, Connecticut web advertising studio</p>
+          <h1>Websites that make small businesses look impossible to ignore.</h1>
           <p class="lede">
-            This tiny page shows how Cursor can inspect a repository, add a
-            runnable experience, verify it, commit it, push it, and prepare a PR.
+            Ross Web Services is run by Ross, a 24-year-old computer science
+            graduate building polished websites, campaign pages, and local ad
+            systems for ambitious brands that need momentum now.
           </p>
-          <div class="actions">
-            <a class="button primary" href="#demo">Try the demo</a>
-            <a class="button secondary" href="https://cursor.com" target="_blank" rel="noreferrer">Learn Cursor</a>
+          <div class="hero-actions">
+            <a class="button primary" href="#contact">Start a project</a>
+            <a class="button secondary" href="#services">See services</a>
           </div>
         </div>
 
-        <div class="orb-card" aria-label="Animated visual demo">
-          <div class="orb">
-            <span></span>
-            <span></span>
-            <span></span>
+        <aside class="hero-card" aria-label="Ross Web Services project snapshot">
+          <div class="metric-row">
+            <span class="metric">48hr</span>
+            <span>landing page concept turnaround</span>
           </div>
-          <div class="status-card">
-            <span class="status-dot"></span>
-            <p>Agent is building</p>
+          <div class="campaign-preview">
+            <p>New campaign</p>
+            <h2>Launch-ready local growth</h2>
+            <div class="bars" aria-hidden="true">
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
           </div>
+          <div class="card-footer">
+            <span>CS graduate-built</span>
+            <span>Hartford rooted</span>
+          </div>
+        </aside>
+      </section>
+
+      <section class="trust-strip" aria-label="Company highlights">
+        <p>Custom sites</p>
+        <p>Search-ready pages</p>
+        <p>Ad campaign assets</p>
+        <p>Fast maintenance</p>
+      </section>
+
+      <section id="services" class="section services">
+        <div class="section-heading">
+          <p class="eyebrow">What Ross builds</p>
+          <h2>Modern web presence, without agency drag.</h2>
+        </div>
+        <div class="service-grid">
+          <article>
+            <span class="service-number">01</span>
+            <h3>Business Websites</h3>
+            <p>
+              Clean, responsive websites that explain what you do, build trust,
+              and turn visitors into real leads.
+            </p>
+          </article>
+          <article>
+            <span class="service-number">02</span>
+            <h3>Advertising Landing Pages</h3>
+            <p>
+              Focused pages for promotions, Google Ads, social campaigns, local
+              launches, and seasonal offers.
+            </p>
+          </article>
+          <article>
+            <span class="service-number">03</span>
+            <h3>Brand Refreshes</h3>
+            <p>
+              Sharper messaging, visuals, and page structure for businesses that
+              have outgrown their old site.
+            </p>
+          </article>
         </div>
       </section>
 
-      <section id="demo" class="demo-panel">
+      <section id="work" class="section split-panel">
         <div>
-          <p class="eyebrow">Interactive moment</p>
-          <h2>Click the cards to see the workflow light up.</h2>
+          <p class="eyebrow">Why clients hire Ross</p>
+          <h2>Technical enough to build it right. Local enough to get it.</h2>
+          <p>
+            With a computer science background and a Hartford point of view,
+            Ross blends code, design, and advertising strategy into websites
+            that feel credible from the first click.
+          </p>
         </div>
-        <div class="workflow" aria-live="polite">
-          <button class="step active" data-color="linear-gradient(135deg, #7c3aed, #06b6d4)">
-            <span>01</span>
-            Inspect the repo
+        <div class="checklist">
+          <p><span></span>Mobile-first layouts that load fast</p>
+          <p><span></span>Clear calls-to-action for more inquiries</p>
+          <p><span></span>Copy and structure built around local search</p>
+          <p><span></span>Easy updates after launch</p>
+        </div>
+      </section>
+
+      <section class="section packages">
+        <div class="section-heading">
+          <p class="eyebrow">Simple starting points</p>
+          <h2>Pick the launch path that matches your next move.</h2>
+        </div>
+        <div class="package-grid">
+          <button class="package active" data-package="starter">
+            <span>Starter Site</span>
+            One-page site for a clean, fast launch.
           </button>
-          <button class="step" data-color="linear-gradient(135deg, #06b6d4, #22c55e)">
-            <span>02</span>
-            Build the visual
+          <button class="package" data-package="campaign">
+            <span>Campaign Page</span>
+            A conversion page for ads and promos.
           </button>
-          <button class="step" data-color="linear-gradient(135deg, #f97316, #ec4899)">
-            <span>03</span>
-            Verify it works
-          </button>
-          <button class="step" data-color="linear-gradient(135deg, #111827, #7c3aed)">
-            <span>04</span>
-            Push to GitHub
+          <button class="package" data-package="growth">
+            <span>Growth Refresh</span>
+            Upgrade your site, message, and lead flow.
           </button>
         </div>
+        <div class="package-detail" aria-live="polite">
+          <p class="detail-label">Recommended for</p>
+          <h3>New businesses that need a polished online home.</h3>
+          <p>
+            Includes a custom homepage, mobile styling, contact section, launch
+            checklist, and basic search setup.
+          </p>
+        </div>
+      </section>
+
+      <section id="contact" class="cta">
+        <p class="eyebrow">Ready when you are</p>
+        <h2>Bring Ross Web Services your next website or ad campaign.</h2>
+        <p>
+          Tell Ross what you sell, who you serve, and what you want customers to
+          do next. He will turn it into a clear, modern web presence.
+        </p>
+        <a class="button primary" href="mailto:hello@rosswebservices.com">Email Ross</a>
       </section>
     </main>
 
